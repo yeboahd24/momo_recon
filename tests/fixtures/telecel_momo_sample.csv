@@ -1,0 +1,6 @@
+Transaction Date,Transaction Amount,TxnType,Sender,TransID,Narration
+27/02/2026,GHS 100.00,Received,+233241234567,TEL001,Cash received
+27/02/2026,GHS 200.00,Received,+233242345678,TEL002,Cash received
+26/02/2026,GHS 300.00,Sent,+233243456789,TEL003,Cash sent
+26/02/2026,GHS 450.00,Received,+233244567890,TEL004,Cash received
+25/02/2026,GHS 500.00,Received,+233245678901,TEL005,Cash received

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<smses count="6">
+  <sms body="MoMo: You have received GHS 100.00 from 024 123 4567 on 27/02/2026. Your new balance is GHS 500.00." address="MobileMoney" />
+  <sms body="MoMo: You have received GHS 200.00 from 024 234 5678 on 27/02/2026. Your new balance is GHS 700.00." address="MobileMoney" />
+  <sms body="MoMo: GHS 150.00 sent to 024 345 6789 on 27/02/2026. Your new balance is GHS 550.00." address="MobileMoney" />
+  <sms body="MoMo: You have received GHS 300.00 from 024 456 7890 on 26/02/2026. Your new balance is GHS 850.00." address="MobileMoney" />
+  <sms body="Hello, your appointment is tomorrow at 3pm." address="Doctor" />
+  <sms body="Mobile Money: You have received GHS 450.00 from 024 567 8901 on 26/02/2026. Balance: GHS 1300.00." address="MTN" />
+</smses>
